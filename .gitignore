@@ -1,0 +1,64 @@
+# Зависимости
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Логи
+logs/
+*.log
+npm-debug.log*
+
+# Файлы окружения
+.env
+.env.local
+.env.*.local
+
+# Директории сборки
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Кэш
+.cache/
+.parcel-cache/
+.turbo/
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Файлы покрытия тестов
+coverage/
+.nyc_output/
+
+# Временные файлы
+*.tmp
+*.temp
+
+# Файлы отладки
+*.log
+*.pid
+*.seed
+
+# Файлы конфигурации, содержащие секреты
+.env.*
+*.key
+*.pem
+
+# Файлы, специфичные для платформ
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
